@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4F46E5;
+  --color-secondary: #7C3AED;
+  --color-success: #059669;
+  --color-danger: #DC2626;
+  --color-warning: #D97706;
+  --color-dark: #1F2937;
+  --color-darkLight: #374151;
+
+  --animate-fade-in: fadeIn 0.5s ease-out;
+  --animate-slide-up: slideUp 0.5s ease-out;
+  --animate-scale-in: scaleIn 0.3s ease-out;
+  --animate-pulse-glow: pulseGlow 2s infinite;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes slideUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  0% { opacity: 0; transform: scale(0.9); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 5px rgba(79, 70, 229, 0.5); }
+  50% { box-shadow: 0 0 20px rgba(79, 70, 229, 0.8); }
+}
+
+body {
+  background: linear-gradient(135deg, #1F2937 0%, #111827 100%);
+  min-height: 100vh;
+  margin: 0;
+}
+
+.rpg-box {
+  background-color: #374151;
+  border: 2px solid rgba(79, 70, 229, 0.5);
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.rpg-button {
+  padding: 0.75rem 1.5rem;
+  background-color: #4F46E5;
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  transition: all 0.3s;
+  cursor: pointer;
+  border: none;
+}
+
+.rpg-button:hover {
+  background-color: rgba(79, 70, 229, 0.8);
+  transform: scale(1.05);
+  box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.5);
+}
+
+.rpg-button-secondary {
+  padding: 0.75rem 1.5rem;
+  background-color: #7C3AED;
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  transition: all 0.3s;
+  cursor: pointer;
+  border: none;
+}
+
+.rpg-button-secondary:hover {
+  background-color: rgba(124, 58, 237, 0.8);
+  transform: scale(1.05);
+  box-shadow: 0 10px 15px -3px rgba(124, 58, 237, 0.5);
+}
+
+.quiz-option {
+  width: 100%;
+  padding: 1rem;
+  text-align: left;
+  background-color: rgba(31, 41, 55, 0.5);
+  border: 1px solid #4B5563;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  cursor: pointer;
+  color: white;
+}
+
+.quiz-option:hover {
+  background-color: rgba(79, 70, 229, 0.3);
+  border-color: #4F46E5;
+}
+
+.quiz-option-selected {
+  background-color: rgba(79, 70, 229, 0.4);
+  border-color: #4F46E5;
+}
+
+.quiz-option-correct {
+  background-color: rgba(5, 150, 105, 0.4);
+  border-color: #059669;
+}
+
+.quiz-option-incorrect {
+  background-color: rgba(220, 38, 38, 0.4);
+  border-color: #DC2626;
+}
+
+.learning-point {
+  background: linear-gradient(to right, rgba(79, 70, 229, 0.2), rgba(124, 58, 237, 0.2));
+  border-left: 4px solid #4F46E5;
+  padding: 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin: 1rem 0;
+  animation: slideUp 0.5s ease-out;
+}
+
+.character-card {
+  background-color: #374151;
+  border: 2px solid;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  text-align: center;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.character-card:hover {
+  transform: scale(1.05);
+}
+
+.progress-bar {
+  height: 0.75rem;
+  background-color: #1F2937;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(to right, #4F46E5, #7C3AED);
+  transition: all 0.5s;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1F2937;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4F46E5;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7C3AED;
+}
